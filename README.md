@@ -16,15 +16,19 @@ Static HTML, CSS and JavaScript: no build step, no backend, no paid hosting. Mad
 | `privacy.html` | Privacy Policy (**draft**) |
 | `404.html` | "Page not found" (GitHub Pages uses it automatically) |
 
+All files sit in one folder, so the whole site uploads to GitHub in one go:
+
 ```
-assets/   NEXA star logo (gold + white) and favicon
-css/      style.css — all styles
-fonts/    Schibsted Grotesk (SIL Open Font License, see fonts/OFL.txt)
-js/       config.js — your links · main.js — menu, animations, link wiring
-.nojekyll tells GitHub Pages to serve the files as they are
+*.html                    the pages
+style.css                 all styles
+config.js                 your store link, price and Discord invite
+main.js                   menu, animations, link wiring
+nexa-star.svg, nexa-star-white.svg, favicon.svg   logo
+schibsted-grotesk.woff2   font (SIL Open Font License, see OFL.txt)
+.nojekyll                 tells GitHub Pages to serve the files as they are
 ```
 
-## 1. Add your store link, price and Discord (js/config.js)
+## 1. Add your store link, price and Discord (config.js)
 
 NEXA is paid. The site doesn't take payments itself (GitHub Pages can't). The Buy button sends people to your store's checkout page instead, e.g. Gumroad, Lemon Squeezy, a Stripe Payment Link or Tebex.
 
